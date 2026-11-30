@@ -58,7 +58,7 @@ Eight narration recordings play on their own, outside the videos (screens 2, 3, 
 `VIDEO_SCRIPT_AR.docx` under "Audio outside the videos", with the Arabic text each reads). They are Hebrew voices.
 No song, no sound effects.
 
-## What the Arabic build ships instead, for now
+## What the Arabic build shipped before the media arrived (superseded 2026-11-25: videos and the eight recordings are in)
 
 The Arabic videos and recordings do not exist yet. `assets-ar/videos` and `assets-ar/audio` hold **silent placeholders
 of the same name and length** (`tools/make_placeholders.py`): a video shows its poster frame, an audio file is silence.

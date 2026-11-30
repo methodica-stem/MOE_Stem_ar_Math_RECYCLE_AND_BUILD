@@ -113,8 +113,14 @@ p, .q-body, .q-instruction, .fb-body p { text-wrap: pretty; }
    (text, months, answers, explanation box) and has no room for a panel; it stays over the text (draggable).      */
 #feedback-popup.fb-q1:not(.retry):not(.retryPartial) { left: 181px; top: 706px; bottom: auto; }
 #feedback-popup.fb-q1:not(.retry):not(.retryPartial) .fb-body p { line-height: 1.2; }
-#feedback-popup.fb-q2:not(.retry):not(.retryPartial) { left: 1070px; top: 743px; bottom: auto; width: 690px; }
-#feedback-popup.fb-q2:not(.retry):not(.retryPartial) .fb-body p { font-size: 30px; line-height: 1.2; }
+/* Q2 (reviewer, QA pin #30, 2026-11-29): at x 1070 the panel sat under the "I want to hear" boy and his bubble (x 1100-1752),
+   which pop up 3 s later and hid it. Back to the Hebrew's place: under the table on the left (Hebrew 150-1090, over the leftover
+   chips, which are locked by then), 16px below the table (762) and 16px clear of the bubble (1100). Boy 70px and bubble 40px lower:
+   the Arabic question ends at 652 (Hebrew 595) and his head and the bubble's top covered its last line. Measured with q2probe. */
+#feedback-popup.fb-q2:not(.retry):not(.retryPartial) { left: 150px; top: 778px; bottom: auto; width: 934px; }
+#feedback-popup.fb-q2:not(.retry):not(.retryPartial) .fb-body p { font-size: 32px; line-height: 1.2; }
+[data-sid="q2"] .hear-kid { margin-top: 70px; }
+[data-sid="q2"] .hear-bubble { margin-top: 40px; }
 #feedback-popup.fb-q6a:not(.retry):not(.retryPartial) { top: 728px; }
 #feedback-popup.fb-q6b:not(.retry):not(.retryPartial) { top: 684px; }
 #feedback-popup.fb-q7:not(.retry):not(.retryPartial) { top: 668px; }
